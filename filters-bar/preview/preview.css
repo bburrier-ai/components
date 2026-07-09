@@ -1,0 +1,51 @@
+:root {
+  --color-bg: #e2e2dd;
+  --color-surface: #fafafa;
+  --color-text: #222222;
+  --color-text-muted: #666666;
+  --color-border: #cccccc;
+  --radius-sm: 2px;
+  --font-sans: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+.page-main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+h1 {
+  font-size: 1.1rem;
+  margin: 0 0 1rem;
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.data-table th {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Filters bar — preview</title>
+    <link rel="stylesheet" href="preview.css">
+    <link rel="stylesheet" href="../../public/filters-bar/filters-bar.css">
+  </head>
+  <body>
+    <main class="page-main">
+      <h1>Events</h1>
+      
+      <div class="filters-bar">
+        <div>
+          <label for="search">Search</label>
+          <input type="search" id="search" placeholder="path, id…" />
+        </div>
+        <div>
+          <label for="type">Type</label>
+          <select id="type">
+            <option>All</option>
+            <option>Pageview</option>
+            <option>Click</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card table-card">  
+        <table class="data-table">
+          <thead>
+            <tr><th>Time</th><th>Type</th><th>Path</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>10:01</td><td>pageview</td><td>/</td></tr>
+            <tr><td>10:02</td><td>click</td><td>/pricing</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </body>
+</html>

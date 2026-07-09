@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>User avatar menu — component preview</title>
+    <link rel="stylesheet" href="../../public/user-avatar-menu/user-avatar-menu.css">
+    <link rel="stylesheet" href="preview.css">
+  </head>
+  <body class="has-app-header">
+    <header class="app-header">
+      <div class="app-header-inner">
+        <div class="app-header-start">
+          <h1 class="app-title"><a href="#" class="app-title-link">Example App</a></h1>
+        </div>
+
+        <nav class="app-nav app-nav--desktop" aria-label="Main">
+          <a href="#" class="active"><span>Dashboard</span></a>
+          <a href="#"><span>Invoices</span></a>
+          <a href="#"><span>Customers</span></a>
+          <a href="#"><span>Companies</span></a>
+        </nav>
+
+        <details class="user-avatar-menu" id="user-menu">
+          <summary class="user-avatar-menu__trigger" aria-label="Open user menu">
+            <span class="user-avatar" data-avatar-root>
+              <canvas class="user-avatar__sketch" aria-hidden="true"></canvas>
+              <span class="user-avatar__initial" data-avatar-initial>B</span>
+            </span>
+          </summary>
+          <div class="user-avatar-menu__dropdown" role="menu" aria-label="User menu">
+            <div class="user-avatar-menu__identity">
+              <span class="user-avatar user-avatar--lg" data-avatar-root>
+                <canvas class="user-avatar__sketch" aria-hidden="true"></canvas>
+                <span class="user-avatar__initial" data-avatar-initial>B</span>
+              </span>
+              <div class="user-avatar-menu__meta">
+                <span class="user-avatar-menu__username" data-username>admin</span>
+                <span class="user-avatar-menu__display-name" data-display-name>Admin</span>
+                <div class="user-avatar-menu__contexts">
+                  <span class="user-avatar-menu__context-line" data-context-key="company">
+                    <span class="user-avatar-menu__context-line-label">Company</span>
+                    <span class="user-avatar-menu__context-line-value" data-context-name="company">Northwind Consulting</span>
+                  </span>
+                  <span class="user-avatar-menu__context-line" data-context-key="customer">
+                    <span class="user-avatar-menu__context-line-label">Customer</span>
+                    <span class="user-avatar-menu__context-line-value" data-context-name="customer">Summit Digital LLC</span>
+                  </span>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="user-avatar-menu__context-switch"
+                data-context-switch
+                aria-label="Switch context"
+                aria-expanded="false"
+                aria-controls="user-menu-context-panel"
+              >
+                <svg>
+                  <path d="M5.22 14.78a.75.75 0 0 0 1.06-1.06L4.56 12h8.69a.75.75 0 0 0 0-1.5H4.56l1.72-1.72a.75.75 0 0 0-1.06-1.06l-3 3a.75.75 0 0 0 0 1.06l3 3Zm5.56-6.5a.75.75 0 1 1-1.06-1.06l1.72-1.72H2.75a.75.75 0 0 1 0-1.5h8.69L9.72 2.28a.75.75 0 0 1 1.06-1.06l3 3a.75.75 0 0 1 0 1.06l-3 3Z"></path>
+                </svg>
+              </button>
+            </div>
+            <div class="user-avatar-menu__context-panel" id="user-menu-context-panel" data-context-panel hidden>
+              <section class="user-avatar-menu__context-group" data-context-group="company">
+                <div class="user-avatar-menu__context-heading">Switch company</div>
+                <div class="user-avatar-menu__context-list" role="listbox" aria-label="Switch company">
+                  <button type="button" class="user-avatar-menu__context-option is-active" role="option" data-context-key="company" data-context-id="consulting" aria-selected="true">
+                    Northwind Consulting
+                  </button>
+                  <button type="button" class="user-avatar-menu__context-option" role="option" data-context-key="company" data-context-id="labs" aria-selected="false">
+                    Cascade Labs LLC
+                  </button>
+                </div>
+              </section>
+              <div class="user-avatar-menu__context-group-divider" role="separator"></div>
+              <section class="user-avatar-menu__context-group" data-context-group="customer">
+                <div class="user-avatar-menu__context-heading">Switch customer</div>
+                <div class="user-avatar-menu__context-list" role="listbox" aria-label="Switch customer">
+                  <button type="button" class="user-avatar-menu__context-option is-active" role="option" data-context-key="customer" data-context-id="summit" aria-selected="true">
+                    Summit Digital LLC
+                  </button>
+                  <button type="button" class="user-avatar-menu__context-option" role="option" data-context-key="customer" data-context-id="acme" aria-selected="false">
+                    Acme Industries
+                  </button>
+                  <button type="button" class="user-avatar-menu__context-option" role="option" data-context-key="customer" data-context-id="harbor" aria-selected="false">
+                    Harbor Media Group
+                  </button>
+                </div>
+              </section>
+            </div>
+            <div class="user-avatar-menu__divider" role="separator"></div>
+            <nav class="user-avatar-menu__nav" aria-label="Main"></nav>
+            <div class="user-avatar-menu__divider user-avatar-menu__divider--before-signout" role="separator"></div>
+            <button type="button" class="user-avatar-menu__item" role="menuitem" data-sign-out>
+              Sign out
+            </button>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="demo-card">
+        <h2>User avatar menu</h2>
+        <p>
+          Top navigation with user avatar as primary menu control. Supports user avatar image as argument or default geometric sketch.
+        </p>
+        <dl class="demo-active-contexts">
+          <div>
+            <dt>Company</dt>
+            <dd id="active-company-label">Northwind Consulting</dd>
+          </div>
+          <div>
+            <dt>Customer</dt>
+            <dd id="active-customer-label">Summit Digital LLC</dd>
+          </div>
+        </dl>
+
+        <form class="demo-form" id="user-form">
+          <label>
+            Username
+            <input type="text" id="input-username" value="admin" autocomplete="username">
+          </label>
+          <label>
+            Display name
+            <input type="text" id="input-display-name" value="Admin" autocomplete="name">
+          </label>
+          <label>
+            Avatar image URL
+            <input type="url" id="input-avatar-src" placeholder="Leave blank for sketch" autocomplete="off">
+          </label>
+          <button type="submit" class="button">Update preview</button>
+        </form>
+
+        <p class="demo-hint" id="sign-out-hint" hidden>Signed out (mock — would redirect to login).</p>
+      </section>
+    </main>
+
+    <script src="../../public/user-avatar-menu/user-avatar-menu.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>
